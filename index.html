@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elegance Store - The Latest Trends in Men’s Fashion</title>
+  
+  <!-- Cairo Font from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6 Icon Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Benefits Bar -->
+  <div class="top-announcement">
+    <span><i class="fa-solid fa-truck-fast"></i> Fast delivery to all governorates</span>
+    <span><i class="fa-solid fa-shield-halved"></i> Inspect the product before receiving it</span>
+    <span><i class="fa-solid fa-tag"></i> Ongoing discounts and special offers</span>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <a href="#" class="logo">
+      <img src="img/logo.jpg" alt="Elegance Store Logo" class="logo-img" onerror="this.src='https://placehold.co/100x100?text=Logo'">
+      <span>KMT Store</span>
+    </a>
+    
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="mainNav">
+      <a href="#tshirts"><i class="fa-solid fa-vest-patches"></i> T-Shirts</a>
+      <a href="#pants"><i class="fa-solid fa-socks"></i> Pants</a>
+      <a href="#suits"><i class="fa-solid fa-user-tie"></i> Complete Outfits</a>
+      <a href="#reviews"><i class="fa-solid fa-star"></i> Reviews & Ratings</a>
+    </nav>
+  </header>
+
+  <!-- Main Hero Banner -->
+  <div class="hero">
+    <span class="hero-badge"><i class="fa-solid fa-fire"></i> New Season Collection 2026</span>
+    <h1>Your Style Starts Here</h1>
+    <p>The finest modern fabrics at competitive prices, guaranteed quality, and fast delivery right to your doorstep.</p>
+    <a href="#tshirts" class="hero-btn">
+      <span>Shop the Collection Now</span>
+      <i class="fa-solid fa-arrow-down"></i>
+    </a>
+  </div>
+
+  <div class="container">
+
+    <!-- Quick Benefits Bar -->
+    <div class="features-bar">
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-box-open"></i></div>
+        <div class="feature-text">
+          <h4>Inspect Before Paying</h4>
+          <p>Check your order comfortably upon delivery</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+        <div class="feature-text">
+          <h4>Easy Exchange & Returns</h4>
+          <p>Within 14 days of purchase</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+        <div class="feature-text">
+          <h4>Customer Service 01031491007</h4>
+          <p>Contact us via WhatsApp</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= 1. T-Shirts Collection ================= -->
+    <div class="section-header" id="tshirts">
+      <h2 class="section-title">T-Shirts Collection</h2>
+      <p class="section-subtitle">Comfortable, practical natural fabrics of the highest quality</p>
+    </div>
+    
+    <div class="products-grid">
+      
+      <!-- T-Shirt 1 -->
+      <div class="product-card">
+        <span class="badge-sale">23% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-tshirt1" src="img/tshirt1-1.jpg" alt="Casual Cotton T-Shirt">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/tshirt1-1.jpg" class="active" onclick="changeImage('main-tshirt1', this)" alt="Image 1">
+            <img src="img/tshirt1-2.jpg" onclick="changeImage('main-tshirt1', this)" alt="Image 2">
+            <img src="img/tshirt1-3.jpg" onclick="changeImage('main-tshirt1', this)" alt="Image 3">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Casual T-Shirts</div>
+            <h3 class="product-title">Egyptian Linen. 100% Natural. 🇪🇬
+Lightweight, breathable, and effortlessly stylish — made for everyday comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">999 EGP</span>
+              <span class="old-price">1249 EGP</span>
+              <span class="save-badge">Save 250 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- T-Shirt 2 -->
+      <div class="product-card">
+        <span class="badge-sale">26% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-tshirt2" src="img/tshirt2-1.jpg" alt="Classic Polo T-Shirt">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/tshirt2-1.jpg" class="active" onclick="changeImage('main-tshirt2', this)" alt="Image 1">
+            <img src="img/tshirt2-2.jpg" onclick="changeImage('main-tshirt2', this)" alt="Image 2">
+            <img src="img/tshirt2-3.jpg" onclick="changeImage('main-tshirt2', this)" alt="Image 3">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Classic Polo</div>
+            <h3 class="product-title">Egyptian Linen. 100% Natural. 🇪🇬
+Lightweight, breathable, and effortlessly stylish — made for everyday comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">999 EGP</span>
+              <span class="old-price">1349 EGP</span>
+              <span class="save-badge">Save 350 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ================= 2. Pants Collection ================= -->
+    <div class="section-header" id="pants">
+      <h2 class="section-title">Pants Collection</h2>
+      <p class="section-subtitle">Modern cuts and a comfortable fit for every occasion</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- Pants 1 -->
+      <div class="product-card">
+        <span class="badge-sale">25% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-pant1" src="img/pants1-1.jpg" alt="Modern Jeans">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/pants1-1.jpg" class="active" onclick="changeImage('main-pant1', this)" alt="Image 1">
+            <img src="img/pants1-2.jpg" onclick="changeImage('main-pant1', this)" alt="Image 2">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Jeans</div>
+            <h3 class="product-title">Egyptian Linen. 100% Natural. 🇪🇬
+Lightweight, breathable, and effortlessly stylish — designed for all-day comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">1499 EGP</span>
+              <span class="old-price">1999 EGP</span>
+              <span class="save-badge">Save 500 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Pants 2 -->
+      <div class="product-card">
+        <span class="badge-sale">25% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-pant2" src="img/pants2-1.jpg" alt="Comfortable Sweatpants">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/pants2-1.jpg" class="active" onclick="changeImage('main-pant2', this)" alt="Image 1">
+            <img src="img/pants2-2.jpg" onclick="changeImage('main-pant2', this)" alt="Image 2">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Sweatpants</div>
+            <h3 class="product-title">Egyptian Linen. 100% Natural. 🇪🇬
+Lightweight, breathable, and effortlessly stylish — designed for all-day comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">1499 EGP</span>
+              <span class="old-price">1999 EGP</span>
+              <span class="save-badge">Save 500 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ================= 3. Complete Outfits Collection ================= -->
+    <div class="section-header" id="suits">
+      <h2 class="section-title">Complete Outfits Collection</h2>
+      <p class="section-subtitle">Coordinated outfits that take the guesswork out of styling</p>
+    </div>
+
+    <div class="products-grid">
+
+      <!-- Outfit 1 -->
+      <div class="product-card">
+        <span class="badge-sale">23% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-suit1" src="img/suit1-1.jpg" alt="Casual Summer Outfit">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/suit1-1.jpg" class="active" onclick="changeImage('main-suit1', this)" alt="Image 1">
+            <img src="img/suit1-2.jpg" onclick="changeImage('main-suit1', this)" alt="Image 2">
+            <img src="img/suit1-3.jpg" onclick="changeImage('main-suit1', this)" alt="Image 3">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Casual Outfits</div>
+            <h3 class="product-title">Egyptian Linen Suit. 100% Natural. 🇪🇬
+Refined, breathable, and effortlessly elegant — tailored for timeless style and all-day comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">1999 EGP</span>
+              <span class="old-price">2500 EGP</span>
+              <span class="save-badge">Save 500 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Outfit 2 -->
+      <div class="product-card">
+        <span class="badge-sale">23% OFF</span>
+        <div class="card-gallery">
+          <div class="main-image-wrapper">
+            <img id="main-suit2" src="img/suit2-1.jpg" alt="Complete Sports Outfit">
+          </div>
+          <div class="thumbnail-list">
+            <img src="img/suit2-1.jpg" class="active" onclick="changeImage('main-suit2', this)" alt="Image 1">
+            <img src="img/suit2-2.jpg" onclick="changeImage('main-suit2', this)" alt="Image 2">
+            <img src="img/suit2-3.jpg" onclick="changeImage('main-suit2', this)" alt="Image 3">
+          </div>
+        </div>
+        <div class="product-details">
+          <div>
+            <div class="product-category">Sportswear</div>
+            <h3 class="product-title">Egyptian Linen Suit. 100% Natural. 🇪🇬
+Refined, breathable, and effortlessly elegant — tailored for timeless style and all-day comfort.
+</h3>
+            <div class="price-container">
+              <span class="current-price">1999 EGP</span>
+              <span class="old-price">2500 EGP</span>
+              <span class="save-badge">Save 500 EGP</span>
+            </div>
+          </div>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" class="btn-whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Order via WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ================= Customer Reviews ================= -->
+    <div class="section-header" id="reviews">
+      <h2 class="section-title">Customer Reviews</h2>
+      <p class="section-subtitle">Real experiences from customers who trusted us</p>
+    </div>
+    
+    <div class="reviews-section">
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="reviewer-header">
+            <div class="reviewer-avatar">A</div>
+            <div class="reviewer-info">
+              <h4>Ahmed Mahmoud</h4>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Buyer</span>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">The fabric is excellent, and the size fits perfectly as described. Delivery arrived within just 48 hours, and the delivery representative was very professional.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="reviewer-header">
+            <div class="reviewer-avatar">S</div>
+            <div class="reviewer-info">
+              <h4>Sara Ali</h4>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Buyer</span>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">I bought a complete outfit, and the quality was outstanding. WhatsApp customer service was incredibly fast and helpful.</p>
+        </div>
+
+        <div class="review-card">
+          <div class="reviewer-header">
+            <div class="reviewer-avatar">M</div>
+            <div class="reviewer-info">
+              <h4>Mohamed El Said</h4>
+              <span class="verified-badge"><i class="fa-solid fa-circle-check"></i> Verified Buyer</span>
+            </div>
+          </div>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star-half-stroke"></i>
+          </div>
+          <p class="review-text">The T-shirts are made from excellent pure cotton, comfortable in summer, and worth far more than their price.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>Elegance Store</h4>
+        <p>Your top destination for the latest fashion and clothing trends in Egypt and the Arab world, at the best prices and highest quality.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/1EZQvvBJkv/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/kmt.studioo?igsi=MXBxajRhbWllMGxmMA==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="tiktok.com/@kmt.studioo" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://api.whatsapp.com/send/?phone=201031491007" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Store Categories</h4>
+        <ul>
+          <li><a href="#tshirts"><i class="fa-solid fa-angle-left"></i> T-Shirts</a></li>
+          <li><a href="#pants"><i class="fa-solid fa-angle-left"></i> Pants</a></li>
+          <li><a href="#suits"><i class="fa-solid fa-angle-left"></i> Complete Outfits</a></li>
+          <li><a href="#reviews"><i class="fa-solid fa-angle-left"></i> Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#"><i class="fa-solid fa-truck"></i> Delivery Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-rotate-left"></i> Return Policy</a></li>
+          <li><a href="#"><i class="fa-solid fa-shield-halved"></i> Warranty & Security</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="copyright">
+      All Rights Reserved &copy; 2026 - Elegance Store
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://api.whatsapp.com/send/?phone=201031491007" class="floating-whatsapp" target="_blank" title="Contact via WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
